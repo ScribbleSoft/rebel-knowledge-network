@@ -1,0 +1,10 @@
+{
+  "name": "rebel-knowledge-network",
+  "version": "1.0.0",
+  "description": "Amalgamind's open library: Everything Is Words, chapter by chapter, and the working files that go with it. Read-only, with no account and no sign-in.",
+  "author": {
+    "name": "ScribbleSoft",
+    "url": "https://amalgamind.site"
+  },
+  "homepage": "https://amalgamind.site",
+  "repository": "https://github.com/ScribbleSoft/rebel-knowledge-network"}

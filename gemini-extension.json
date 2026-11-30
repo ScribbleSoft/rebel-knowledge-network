@@ -1,0 +1,10 @@
+{
+  "name": "rebel-knowledge-network",
+  "version": "1.0.0",
+  "description": "Amalgamind's open library: Everything Is Words, chapter by chapter, and the working files that go with it. Read-only, with no account and no sign-in.",
+  "mcpServers": {
+    "rebel-knowledge-network": {
+      "httpUrl": "https://app.amalgamind.site/library/mcp"
+    }
+  }
+}

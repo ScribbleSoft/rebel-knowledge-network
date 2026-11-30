@@ -1,0 +1,20 @@
+{
+  "name": "rebel-knowledge-network",
+  "owner": {
+    "name": "ScribbleSoft",
+    "url": "https://amalgamind.site"
+  },
+  "metadata": {
+    "description": "Amalgamind's open library, as a Claude Code plugin."
+  },
+  "plugins": [
+    {
+      "name": "rebel-knowledge-network",
+      "source": "./",
+      "description": "Amalgamind's open library: Everything Is Words, chapter by chapter, and the working files that go with it. Read-only, with no account and no sign-in.",
+      "version": "1.0.0",
+      "homepage": "https://amalgamind.site",
+      "category": "knowledge"
+    }
+  ]
+}
